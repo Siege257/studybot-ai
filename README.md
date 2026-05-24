@@ -5,7 +5,7 @@ An AI-powered study assistant web app built with Python, Flask, and the Groq LLa
 ## Features
 - Ask questions on any academic topic
 - Get clear, simple explanations powered by LLaMA 3.3 70B
-- Chat history saved in sidebar (like ChatGPT/Claude)
+- Chat history saved in sidebar
 - Delete individual chats
 - Exam revision and note summarisation
 
