@@ -23,7 +23,8 @@ An AI-powered study assistant web app built with Python, Flask, and the Groq LLa
 5. Open `http://127.0.0.1:5000`
 
 ## Screenshots
-Coming soon
+<img width="3024" height="1636" alt="Image 25-05-2026 at 10 37 am" src="https://github.com/user-attachments/assets/aa60bbd9-6913-4f62-8e88-141385c3633a" />
+
 
 ## Author
 Mike Rios — Computer Science Student, University of Greenwich
